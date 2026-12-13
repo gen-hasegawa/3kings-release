@@ -254,7 +254,7 @@ There are eight types of stratagems:
 
 ![unit](resources/sc_war_unit.png)
 
-Units placed on the terrain are represented as units 1 through 5.
+Units placed on the terrain are represented as units 1 through 6.(MSX2 consists of 6 units)
 Each unit is controlled as one group.
 The lower window shows the strength of the attacking units on the left and the defending units on the right.
 
@@ -279,6 +279,14 @@ Rulers with high mobility can move across more squares.
 
 In battle, moving into a square occupied by an enemy unit triggers an attack.
 Move toward the enemy unit you want to attack.
+
+In MSX2, units have a specific orientation. Defense is lower when attacked from the sides or the rear. Try to target the sides or rear of enemy units, while ensuring your own weak points remain protected.
+
+|Unit orientation|Effect|
+| :--- | :--- |
+|Front|No terrain modifier|
+|Side|Defender -1|
+|Back|Defender -2|
 
 ### Terrain
 
